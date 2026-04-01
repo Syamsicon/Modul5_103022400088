@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\New folder\\Modul5_103022400088\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0E916D4E-454D-4B5E-87DB-488EF5274F2B}|Modul5_103022400088\\Modul5_103022400088.csproj|d:\\new folder\\modul5_103022400088\\modul5_103022400088\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E916D4E-454D-4B5E-87DB-488EF5274F2B}|Modul5_103022400088\\Modul5_103022400088.csproj|solutionrelative:modul5_103022400088\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{789C7664-CA9B-CF37-7C75-8EE025E8BEEF}|Modul5_103022400088\\Modul5_103022400088.csproj|d:\\new folder\\modul5_103022400088\\modul5_103022400088\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789C7664-CA9B-CF37-7C75-8EE025E8BEEF}|Modul5_103022400088\\Modul5_103022400088.csproj|solutionrelative:modul5_103022400088\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789C7664-CA9B-CF37-7C75-8EE025E8BEEF}|Modul5_103022400088\\Modul5_103022400088.csproj|d:\\new folder\\modul5_103022400088\\modul5_103022400088\\simpledatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789C7664-CA9B-CF37-7C75-8EE025E8BEEF}|Modul5_103022400088\\Modul5_103022400088.csproj|solutionrelative:modul5_103022400088\\simpledatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SimpleDataBase.cs",
+              "DocumentMoniker": "D:\\New folder\\Modul5_103022400088\\Modul5_103022400088\\SimpleDataBase.cs",
+              "RelativeDocumentMoniker": "Modul5_103022400088\\SimpleDataBase.cs",
+              "ToolTip": "D:\\New folder\\Modul5_103022400088\\Modul5_103022400088\\SimpleDataBase.cs*",
+              "RelativeToolTip": "Modul5_103022400088\\SimpleDataBase.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T00:38:04.871Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\New folder\\Modul5_103022400088\\Modul5_103022400088\\Program.cs",
               "RelativeDocumentMoniker": "Modul5_103022400088\\Program.cs",
-              "ToolTip": "D:\\New folder\\Modul5_103022400088\\Modul5_103022400088\\Program.cs",
-              "RelativeToolTip": "Modul5_103022400088\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\New folder\\Modul5_103022400088\\Modul5_103022400088\\Program.cs*",
+              "RelativeToolTip": "Modul5_103022400088\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-31T23:44:10.007Z",
               "EditorCaption": ""
